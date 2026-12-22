@@ -1,0 +1,6 @@
+{
+  "name": "Zap Link Android Framework",
+  "description": "Kotlin codebase explorer, architecture visualizer, and implementation reference for the Zap Link peer-to-peer data sharing framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
